@@ -42,7 +42,8 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
-
+#csv
+*.csv 
 # Build files
 build/
 dist/
